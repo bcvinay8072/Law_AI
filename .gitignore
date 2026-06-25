@@ -1,0 +1,14 @@
+# Environment Variables
+.env
+__pycache__/
+
+# Datasets and Large Files
+*.jsonl
+*.csv
+data/
+
+# ChromaDB storage
+chroma_db_storage/
+
+# Python artifacts
+*.pyc

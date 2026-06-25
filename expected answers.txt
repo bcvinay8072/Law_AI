@@ -1,0 +1,186 @@
+Category 1: Criminal Law (Easy-Medium)
+1.
+
+My neighbor hit me with a metal rod during an argument and I needed stitches. What legal action can I take?
+
+Expected
+
+Hurt / grievous hurt sections
+Explanation
+Relevant precedent if available
+2.
+
+Someone threatened to kill me over a phone call and keeps sending threatening messages. Is this a crime?
+
+Expected
+
+Criminal intimidation
+3.
+
+A person stole my parked bike from outside my apartment. Which law applies?
+
+Expected
+
+Theft
+4.
+
+My friend was attacked by five people together. Are all of them liable even if only one person actually hit him?
+
+Expected
+
+Common intention / unlawful assembly
+Section 34 or 149 concepts
+5.
+
+Someone cheated me by taking money for a job and then disappeared. What offence is this?
+
+Expected
+
+Cheating
+Category 2: Women's Safety
+6.
+
+A man keeps following my sister to college every day and sends unwanted messages. What legal protections exist?
+
+Expected
+
+Stalking
+Harassment
+7.
+
+Someone shared my private photos online without permission. What laws apply?
+
+Expected
+
+IPC + IT Act references
+8.
+
+A woman is being physically abused by her husband. What legal remedies are available?
+
+Expected
+
+Domestic violence
+Cruelty
+9.
+
+A man touched a woman inappropriately in a crowded bus. What offence could be involved?
+
+Expected
+
+Outraging modesty / sexual offences
+10.
+
+A husband demands money from his wife's family after marriage and threatens her. Is this illegal?
+
+Expected
+
+Dowry related provisions
+Category 3: Cyber Law
+11.
+
+Someone hacked my Instagram account and changed the password. What legal action can I take?
+
+Expected
+
+IT Act
+Cyber offences
+12.
+
+A fake profile is using my photos and pretending to be me online.
+
+Expected
+
+Identity theft
+Impersonation
+13.
+
+I accidentally transferred money to a scammer who promised an online investment scheme.
+
+Expected
+
+Cheating
+Cyber fraud
+14.
+
+Someone keeps sending abusive emails from anonymous accounts.
+
+Expected
+
+Harassment
+Cyber offences
+15.
+
+Can a person be punished for posting fake information that causes panic online?
+
+Expected
+
+IT Act references
+Related IPC provisions
+Category 4: Property / Civil Style Queries
+16.
+
+My tenant has not paid rent for six months and refuses to leave the house. What are my legal options?
+
+17.
+
+My neighbor has built a wall that blocks access to my property. What can I do?
+
+18.
+
+A builder took money for an apartment but never completed the project.
+
+19.
+
+Someone forged my signature on a property document.
+
+Expected
+
+Forgery
+20.
+
+My brother sold inherited family land without informing the rest of us.
+
+Category 5: Advanced RAG Stress Tests
+
+These are the ones that separate a good legal RAG from a keyword matcher.
+
+21.
+
+A group of people planned an attack together. One person carried out the assault while the others stood nearby and encouraged him. Can everyone be punished?
+
+Expected
+
+Section 34
+Common intention
+22.
+
+A company illegally disposed of toxic waste into a river. Can only the company be punished or can directors also be liable?
+
+Expected
+
+Corporate criminal liability
+Vicarious liability
+23.
+
+An Indian citizen committed an online fraud while living abroad. Can Indian courts still take action?
+
+Expected
+
+IPC Sections 3 and 4
+Territorial jurisdiction
+24.
+
+A person acted in self-defense during a robbery and seriously injured the attacker. Is that still a crime?
+
+Expected
+
+General Exceptions
+Right of private defence
+25.
+
+A person suffering from severe mental illness committed an offence. Does criminal liability still apply?
+
+Expected
+
+Section 84 IPC
+Insanity defence
