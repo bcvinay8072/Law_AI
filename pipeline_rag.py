@@ -75,14 +75,15 @@ def retrieve_context(query: str, top_k: int = 3) -> str:
 # ==========================================
 # 3. GENERATION FUNCTION
 # ==========================================
-def generate_answer(query: str, context: str) -> str:
+def generate_answer(query: str, context: str, target_language: str = "English") -> str:
     """
     Sends the user query and the retrieved context to the LLM to generate an answer.
     """
-    system_prompt = """You are an expert Legal AI Assistant. 
+    system_prompt = f"""You are an expert Legal AI Assistant. 
 You must answer the user's question accurately using ONLY the provided context blocks. 
 Cite your sources (e.g., 'According to Section X of Act Y...' or 'In the case of Z...').
-If the context does not contain the answer, explicitly state that you do not have enough information to answer."""
+If the context does not contain the answer, explicitly state that you do not have enough information to answer.
+CRITICAL: You MUST write your final response entirely in the {target_language} language. Ensure legal terms are accurately translated or transliterated, but keep the meaning strictly aligned with the provided context."""
 
     user_prompt = f"CONTEXT:\n{context}\n\nUSER QUESTION: {query}"
 

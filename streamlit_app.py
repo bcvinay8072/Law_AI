@@ -105,15 +105,16 @@ def retrieve_context(query: str, top_k: int = 5) -> list:
     # Return only the absolute best 'top_k' chunks
     return candidate_blocks[:top_k]
 
-def generate_answer(query: str, context_blocks: list) -> str:
+def generate_answer(query: str, context_blocks: list, target_language: str = "English") -> str:
     """Sends the context and query to the LLM."""
     # Combine context blocks into a single string
     context_str = "\n\n".join([f"[{b['source']}]\n{b['text']}" for b in context_blocks])
     
-    system_prompt = """You are an expert Legal AI Assistant. 
+    system_prompt = f"""You are an expert Legal AI Assistant. 
 You must answer the user's question accurately using ONLY the provided context blocks. 
 Cite your sources (e.g., 'According to Section X of Act Y...' or 'In the case of Z...').
-If the context does not contain the answer, explicitly state that you do not have enough information to answer."""
+If the context does not contain the answer, explicitly state that you do not have enough information to answer.
+CRITICAL: You MUST write your final response entirely in the {target_language} language. Ensure legal terms are accurately translated or transliterated, but keep the meaning strictly aligned with the provided context."""
 
     user_prompt = f"CONTEXT:\n{context_str}\n\nUSER QUESTION: {query}"
 
@@ -138,6 +139,13 @@ if "latest_context" not in st.session_state:
 
 # Title
 st.title("🏛️ Legal RAG Assistant")
+
+with st.sidebar:
+    st.header("⚙️ Settings")
+    target_language = st.selectbox(
+        "🌐 Response Language", 
+        ["English", "Hindi", "Tamil", "Telugu", "Bengali", "Marathi", "Gujarati", "Kannada", "Malayalam"]
+    )
 
 # Create Two Columns (60% left, 40% right)
 col_chat, col_context = st.columns([6, 4])
@@ -185,7 +193,7 @@ with col_chat:
                     st.session_state.latest_context = retrieved_blocks # Update right column
                     
                     # Generate
-                    answer = generate_answer(prompt, retrieved_blocks)
+                    answer = generate_answer(prompt, retrieved_blocks, target_language)
                     
                     # Display
                     st.markdown(answer)
