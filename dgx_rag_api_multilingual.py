@@ -17,8 +17,8 @@ LLM_API_BASE = os.environ.get("LLM_API_BASE", "http://localhost:8005/v1")
 CHROMA_STORAGE_DIR = "./chroma_db_multilingual"
 
 print("Loading Multilingual Models and Database on DGX GPUs...")
-embedding_model = SentenceTransformer("BAAI/bge-m3", device="cuda")
-reranker_model = CrossEncoder("BAAI/bge-reranker-v2-m3", device="cuda")
+embedding_model = SentenceTransformer("BAAI/bge-m3", device="cuda", model_kwargs={"use_safetensors": True})
+reranker_model = CrossEncoder("BAAI/bge-reranker-v2-m3", device="cuda", automodel_args={"use_safetensors": True})
 
 chroma_client = chromadb.PersistentClient(path=CHROMA_STORAGE_DIR)
 col_statutes = chroma_client.get_collection("collection_a_statutes")
