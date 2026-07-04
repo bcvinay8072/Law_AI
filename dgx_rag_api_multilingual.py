@@ -97,7 +97,7 @@ def query_rag(req: QueryRequest):
                 print(f"Failed to translate query to English, using original: {e}")
 
         # 2. Generate using Local Mistral 22B (Pass 1: English Reasoning)
-        system_prompt_en = "You are an expert Legal AI Assistant. Answer accurately using ONLY the provided context blocks. Cite your sources. If the context does not contain the answer, explicitly state that you do not have enough information to answer. CRITICAL: You MUST write your response entirely in English."
+        system_prompt_en = "You are an expert Legal AI Assistant. Answer accurately using ONLY the provided context blocks. Cite your sources. Do NOT use introductory phrases like 'Based on the context', 'In the provided text', or 'According to the context'. Answer directly and naturally. If the context does not contain the answer, explicitly state that you do not have enough information to answer. CRITICAL: You MUST write your response entirely in English."
         user_prompt_en = f"CONTEXT:\n{context_str}\n\nUSER QUESTION: {english_question}"
 
         response_en = openai_client.chat.completions.create(
